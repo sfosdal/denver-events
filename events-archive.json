@@ -5022,6 +5022,259 @@
     "checked": "2026-11-26T16:07:16.867Z",
     "from": 24.95
    }
+  },
+  {
+   "venue": "Folsom Field",
+   "title": "Colorado Buffaloes Football vs. UCF Knights Football",
+   "date": "2026-11-28",
+   "time": "12:00:00",
+   "url": "https://cubuffs.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "TNT"
+    ]
+   }
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-11-28",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Waitress (Touring)",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-11-28",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/nutcracker-magical-christmas-ballet-denver-colorado-11-28-2026/event/1E006477CF04A5F5",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T01:00:22.383Z",
+    "from": 49.4
+   }
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-11-28",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-35/",
+   "type": "concert"
+  },
+  {
+   "venue": "Summit Music Hall",
+   "title": "Senses Fail Presents Still Searching",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/senses-fail-presents-still-searching-denver-colorado-11-28-2026/event/1E0064D0F470E735",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T01:00:42.607Z",
+    "from": 52.75
+   }
+  },
+  {
+   "venue": "Marquis Theater",
+   "title": "Distant",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/distant-denver-colorado-11-28-2026/event/1E00650DB8B0D28F",
+   "type": "concert",
+   "tickets": {
+    "box": 214,
+    "resale": 0,
+    "checked": "2026-11-23T01:00:46.266Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "The Fillmore Auditorium",
+   "title": "Big Head Todd & the Monsters",
+   "date": "2026-11-28",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/big-head-todd-the-monsters-denver-colorado-11-28-2026/event/1E0064DE981F7280",
+   "type": "concert"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-11-28",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ophelia's Electric Soapbox",
+   "title": "Jim E. Brown",
+   "date": "2026-11-28",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/jim-e-brown-denver-colorado-11-28-2026/event/1E00652ACCEAB52F",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T01:01:26.658Z",
+    "from": 34.05
+   }
+  },
+  {
+   "venue": "Boulder Theater",
+   "title": "Leftover Salmon Feat. Sam Bush with special guests Deer Creek Sharpshooters (11/27) and Tonewood (11/28)",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.z2ent.com/events/detail/leftover-salmon-2026-bt-2-nights",
+   "type": "concert"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Enemy Sender Album Release (Live Electronic Music) with Moss Pig + Atonal Stimulant + Paul City + Landon Kinsley",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://hi-dive.com/listing/enemy-sender-album-release-live-electronic-music-with-moss-pig-atonal-stimulant-paul-city-landon-kinsley/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ball Arena",
+   "title": "Colorado Avalanche v San Jose Sharks",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/colorado-avalanche-v-san-jose-sharks-denver-colorado-11-28-2026/event/1E0064EEB2D69F2E",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ALT"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T01:01:46.733Z",
+    "from": 113.05
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "NUTCRACKER! Magical Christmas Ballet",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/nutcracker-magical-christmas-ballet-denver-colorado-11-28-2026/event/1E006477CED3A5C9",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T01:02:06.910Z",
+    "from": 49.4
+   }
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Sam Tallent",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.comedyworks.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "Mr Majestyk's 8-Track Revival",
+   "date": "2026-11-28",
+   "time": "19:30",
+   "url": "https://holdmyticket.com/tickets/466987",
+   "type": "concert"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Waitress (Touring)",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Phyphr w/ Miilk, Blossm, Xenolinguist, Samso",
+   "date": "2026-11-28",
+   "time": "20:05",
+   "url": "https://cervantesmasterpiece.com/event/phyphr-w-miilk-blossm-xenolinguist-samso/cervantes-masterpiece-ballroom/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mission Ballroom",
+   "title": "EPTIC",
+   "date": "2026-11-28",
+   "time": "20:30",
+   "url": "https://www.axs.com/events/1192965/eptic-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Neumonic w/ Villain Era, Frostbyte, SHORDY.",
+   "date": "2026-11-28",
+   "time": "20:30",
+   "url": "https://cervantesmasterpiece.com/event/neumonic-w-villain-era-frostbyte-shordy/cervantes-other-side/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bluebird Theater",
+   "title": "Costa",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "url": "https://www.axs.com/events/1462569/costa-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Mission Ballroom",
+   "title": "Eptic (16 and Over)",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.missionballroom.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ophelia's Electric Soapbox",
+   "title": "I Love R&B [Late Show]",
+   "date": "2026-11-28",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/i-love-rb-late-show-denver-colorado-11-28-2026/event/1E00654187024BC6",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 117,
+    "resale": 0,
+    "checked": "2026-11-23T01:02:11.050Z",
+    "from": 18
+   }
+  },
+  {
+   "venue": "Club Vinyl",
+   "title": "Machinedrum",
+   "date": "2026-11-28",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/machinedrum-club-vinyl-tickets/14426464",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:34.646Z",
+    "from": 24.95
+   }
   }
  ]
 }
