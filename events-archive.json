@@ -5275,6 +5275,76 @@
     "checked": "2026-11-26T16:07:34.646Z",
     "from": 24.95
    }
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Nathan Lund",
+   "date": "2026-11-29",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/nathan-lund",
+   "type": "arts"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Waitress (Touring)",
+   "date": "2026-11-29",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-11-29",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Boettcher Concert Hall",
+   "title": "Home Alone in Concert",
+   "date": "2026-11-29",
+   "time": "14:30:00",
+   "url": "http://www.artscomplex.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-11-29",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-34/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Waitress (Touring)",
+   "date": "2026-11-29",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-11-29",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Summit Music Hall",
+   "title": "Key Glock - Big5 Live!",
+   "date": "2026-11-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/key-glock-big5-live-denver-colorado-11-29-2026/event/1E0065551244C5C7",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:24:00.620Z",
+    "from": 186.03
+   }
   }
  ]
 }
