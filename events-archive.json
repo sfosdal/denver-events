@@ -5345,6 +5345,64 @@
     "checked": "2026-11-25T00:24:00.620Z",
     "from": 186.03
    }
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Thick Skin",
+   "date": "2026-11-30",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/thick-skin",
+   "type": "arts"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "Cyber Monday 10 Show Punch Card Sale",
+   "date": "2026-11-30",
+   "time": "06:00",
+   "url": "https://holdmyticket.com/tickets/469410",
+   "type": "concert"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-11-30",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-33/",
+   "type": "concert"
+  },
+  {
+   "venue": "Marquis Theater",
+   "title": "Catie Turner + Special Guests Kiss Bang",
+   "date": "2026-11-30",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/catie-turner-special-guests-kiss-bang-denver-colorado-11-30-2026/event/1E00651BDAFB2D9F",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-28T19:15:53.931Z",
+   "tickets": {
+    "box": 227,
+    "resale": 0,
+    "checked": "2026-11-25T00:33:46.723Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Mission Ballroom",
+   "title": "Alter Bridge",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "url": "https://www.axs.com/events/1455615/alter-bridge-tickets",
+   "status": "cancelled",
+   "type": "concert",
+   "statusSince": "2026-11-30T19:15:49.093Z"
+  },
+  {
+   "venue": "Bellco Theatre",
+   "title": "Dr. Sanjay Gupta - Evening One",
+   "date": "2026-11-30",
+   "time": "19:30:00",
+   "url": "http://bellcotheatre.com/",
+   "type": "arts"
   }
  ]
 }
