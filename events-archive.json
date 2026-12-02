@@ -5403,6 +5403,84 @@
    "time": "19:30:00",
    "url": "http://bellcotheatre.com/",
    "type": "arts"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "New Talent Night",
+   "date": "2026-12-01",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/new-talent-night",
+   "type": "arts"
+  },
+  {
+   "venue": "Marquis Theater",
+   "title": "Indie 102.3 presents: Wishy - Nature's Pill Tour",
+   "date": "2026-12-01",
+   "time": "",
+   "url": "https://www.ticketmaster.com/indie-1023-presents-wishy-natures-pill-denver-colorado-12-01-2026/event/1E00650D9F176FA6",
+   "type": "concert",
+   "tickets": {
+    "box": 240,
+    "resale": 0,
+    "checked": "2026-11-30T01:02:15.764Z",
+    "from": 10
+   }
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Jersey Boys",
+   "date": "2026-12-01",
+   "time": "",
+   "url": "https://www.denvercenter.org/tickets-events/jersey-boys/",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-01",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-32/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Swing Nights Lindy Jam **TUESDAY 12/1**",
+   "date": "2026-12-01",
+   "time": "18:00",
+   "url": "https://cervantesmasterpiece.com/event/swing-nights-lindy-jam-tuesday-12-1/cervantes-masterpiece-ballroom/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "Whitechapel",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "url": "https://www.axs.com/events/1437213/whitechapel-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-12-01",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Bellco Theatre",
+   "title": "Dr. Sanjay Gupta - Evening Two",
+   "date": "2026-12-01",
+   "time": "19:30:00",
+   "url": "http://bellcotheatre.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "Bluebird Theater",
+   "title": "The Bad Plus Farewell Tour",
+   "date": "2026-12-01",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1511118/the-bad-plus-farewell-tour-tickets",
+   "type": "concert"
   }
  ]
 }
