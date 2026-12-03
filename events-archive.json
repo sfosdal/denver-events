@@ -5481,6 +5481,92 @@
    "time": "20:00",
    "url": "https://www.axs.com/events/1511118/the-bad-plus-farewell-tour-tickets",
    "type": "concert"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Geoffrey Asmus",
+   "date": "2026-12-02",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/geoffrey-asmus",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-02",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-31/",
+   "type": "concert"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "Bodysnatcher",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "url": "https://holdmyticket.com/tickets/465473",
+   "type": "concert"
+  },
+  {
+   "venue": "Gothic Theatre",
+   "title": "AJ McLean",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://www.axs.com/events/1493775/aj-mclean-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-12-02",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Boettcher Concert Hall",
+   "title": "Celtic Woman",
+   "date": "2026-12-02",
+   "time": "19:30:00",
+   "url": "http://www.artscomplex.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "Kip Moore",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1601849/kip-moore-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Bluebird Theater",
+   "title": "Chrissy Chlapecka",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1511128/chrissy-chlapecka-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Yaelokre w/ Ben Caplan",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://cervantesmasterpiece.com/event/yaelokre-w-ben-caplan/cervantes-other-side/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ball Arena",
+   "title": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-denver-colorado-12-02-2026/event/1E0064B2E736C3FD?camefrom=CFC_KSE_RneQapXQUUWeAN6fMjvaWg&utm_source=RneQapXQUUWeAN6fMjvaWg&utm_medium=RneQapXQUUWeAN6fMjvaWg&utm_campaign=RneQapXQUUWeAN6fMjvaWg",
+   "type": "sports",
+   "tickets": {
+    "box": 849,
+    "resale": 632,
+    "checked": "2026-12-02T00:32:44.937Z",
+    "from": 79.5
+   }
   }
  ]
 }
