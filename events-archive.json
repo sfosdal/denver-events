@@ -5567,6 +5567,126 @@
     "checked": "2026-12-02T00:32:44.937Z",
     "from": 79.5
    }
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Geoffrey Asmus",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/geoffrey-asmus",
+   "type": "arts"
+  },
+  {
+   "venue": "The Fillmore Auditorium",
+   "title": "Imminence - Axis Mundi Tour: North America 2026",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://www.ticketmaster.com/imminence-axis-mundi-tour-north-america-denver-colorado-12-03-2026/event/1E0064CB96677E0D",
+   "type": "concert"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-03",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-30/",
+   "type": "concert"
+  },
+  {
+   "venue": "Chautauqua Auditorium",
+   "title": "Humans Required: AI Questions Only We Can Answer",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "url": "https://purchase.chautauqua.com/EventAvailability?WebEventId=CCH120326",
+   "type": "community"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Friends on The Hill + Clove + Shorts",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://hi-dive.com/listing/friends-on-the-hill-clove-shorts/",
+   "type": "concert"
+  },
+  {
+   "venue": "Summit Music Hall",
+   "title": "The Pineapple Thief",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-pineapple-thief-denver-colorado-12-03-2026/event/1E00648ADFE5F818",
+   "type": "concert"
+  },
+  {
+   "venue": "Gothic Theatre",
+   "title": "Electric Avenue",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "url": "https://www.axs.com/events/1647971/electric-avenue-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "Kip Moore",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1601848/kip-moore-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Bluebird Theater",
+   "title": "Willi Carlisle",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1518073/willi-carlisle-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "The Great North Special (Two sets-One all Little Feat set) & Kory Montgomery (Album Release)",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://cervantesmasterpiece.com/event/the-great-north-special-two-sets-one-all-little-feat-set-kory-montgomery-album-release/cervantes-other-side/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ball Arena",
+   "title": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-denver-colorado-12-03-2026/event/1E0064BAFCFA70CC?camefrom=CFC_KSE_RneQapXQUUWeAN6fMjvaWg&utm_source=RneQapXQUUWeAN6fMjvaWg&utm_medium=RneQapXQUUWeAN6fMjvaWg&utm_campaign=RneQapXQUUWeAN6fMjvaWg",
+   "type": "sports"
+  },
+  {
+   "venue": "Grizzly Rose",
+   "title": "Kygo ST Jude Jam, Chris Young & Lee Brice",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/kygo-st-jude-jam-chris-grizzly-rose-tickets/14391254",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "**Sold Out** Shift Ft. Seth David’s R&Bass Tour w/ Special Guest Gardella, Schmux, Spella",
+   "date": "2026-12-03",
+   "time": "20:30",
+   "url": "https://cervantesmasterpiece.com/event/sold-out-shift-ft-seth-davids-rbass-tour-w-special-guest-gardella-schmux-spella/cervantes-masterpiece-ballroom/denver-colorado/",
+   "type": "concert"
   }
  ]
 }
