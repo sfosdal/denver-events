@@ -5687,6 +5687,198 @@
    "time": "20:30",
    "url": "https://cervantesmasterpiece.com/event/sold-out-shift-ft-seth-davids-rbass-tour-w-special-guest-gardella-schmux-spella/cervantes-masterpiece-ballroom/denver-colorado/",
    "type": "concert"
+  },
+  {
+   "venue": "Magness Arena",
+   "title": "Denver Pioneers Hockey vs. University of North Dakota Hockey",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://denverpioneers.com/sports/mens-ice-hockey/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Midco Sports Net",
+     "Altitude Sports",
+     "NCHCHockey.com"
+    ]
+   }
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Geoffrey Asmus",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/geoffrey-asmus",
+   "type": "arts"
+  },
+  {
+   "venue": "Denver Coliseum",
+   "title": "State Spirit Challenge",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.denvercoliseum.com/events/detail/state-spirit-challenge",
+   "type": "community"
+  },
+  {
+   "venue": "Summit Music Hall",
+   "title": "Suicide Silence: Reminders Of Hell Tour",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.ticketmaster.com/suicide-silence-reminders-of-hell-tour-denver-colorado-12-04-2026/event/1E0064EE0A11AA91",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T01:06:08.855Z",
+    "from": 44.25
+   }
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-04",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-29/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Fillmore Auditorium",
+   "title": "Decibel - Metal & Beer Festival: Day 1 Pass (12-04)",
+   "date": "2026-12-04",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/decibel-metal-beer-festival-day-1-denver-colorado-12-04-2026/event/1E006490A077925C",
+   "type": "concert"
+  },
+  {
+   "venue": "Marquis Theater",
+   "title": "Oliver Hazard",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/oliver-hazard-denver-colorado-12-04-2026/event/1E0064C4CF3FBC7C",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Magoo",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://cervantesmasterpiece.com/event/magoo/cervantes-other-side/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "**Sold Out** Magoo",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://cervantesmasterpiece.com/event/sold-out-magoo/cervantes-other-side/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mission Ballroom",
+   "title": "Boogie T's 360° Spectacula",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1423000/boogie-ts-360-spectacula-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Bluebird Theater",
+   "title": "the olllam",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1546641/the-olllam-tickets",
+   "status": "cancelled",
+   "type": "concert",
+   "statusSince": "2026-12-03T19:19:09.331Z"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Glueman + Mr. Clit & The Pink Cigarettes + Pink Lady Monster",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://hi-dive.com/listing/glueman-mr-clit-the-pink-cigarettes-pink-lady-monster/",
+   "type": "concert"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "Emo vs. Pop-Punk: Myspace Music Video Party",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://holdmyticket.com/tickets/468323",
+   "type": "concert"
+  },
+  {
+   "venue": "Gothic Theatre",
+   "title": "Tiny Habits",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1482493/tiny-habits-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "A Drag Queen Christmas",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/a-drag-queen-christmas-denver-colorado-12-04-2026/event/1E0064AEAA5F945F",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Grizzly Rose",
+   "title": "Trey Lewis",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/trey-lewis-grizzly-rose-tickets/14351344",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Bertha: Grateful Drag | The World’s First All-Drag Grateful Dead Tribute Band **Friday 12/4**",
+   "date": "2026-12-04",
+   "time": "20:30",
+   "url": "https://cervantesmasterpiece.com/event/bertha-grateful-drag-the-worlds-first-all-drag-grateful-dead-tribute-band-friday-12-4/cervantes-masterpiece-ballroom/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "Jai Wolf",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://www.axs.com/events/1493862/jai-wolf-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Vinyl",
+   "title": "Samplifire",
+   "date": "2026-12-04",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/samplifire-club-vinyl-tickets/14308214",
+   "type": "concert"
+  },
+  {
+   "venue": "Club Vinyl",
+   "title": "longstoryshort",
+   "date": "2026-12-04",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/longstoryshort-the-basement-at-club-vinyl-tickets/14371454",
+   "type": "concert"
   }
  ]
 }
