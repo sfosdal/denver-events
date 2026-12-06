@@ -5879,6 +5879,219 @@
    "time": "22:00:00",
    "url": "https://www.ticketweb.com/event/longstoryshort-the-basement-at-club-vinyl-tickets/14371454",
    "type": "concert"
+  },
+  {
+   "venue": "Magness Arena",
+   "title": "Denver Pioneers Hockey vs. University of North Dakota Hockey",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://denverpioneers.com/sports/mens-ice-hockey/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NCHCHockey.com"
+    ]
+   }
+  },
+  {
+   "venue": "National Western Complex",
+   "title": "Kenzi’s Causes Toy Shop",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://kenziscauses.org/toy-shop-denver/",
+   "type": "community"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Geoffrey Asmus",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/geoffrey-asmus",
+   "type": "arts"
+  },
+  {
+   "venue": "Denver Coliseum",
+   "title": "State Spirit Challenge",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.denvercoliseum.com/events/detail/state-spirit-challenge",
+   "type": "community"
+  },
+  {
+   "venue": "National Western Complex",
+   "title": "Breakfast With Santa",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "url": "https://national-western-center-authority.square.site/s/shop",
+   "type": "community"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-05",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Fillmore Auditorium",
+   "title": "Decibel - Metal & Beer Festival: Day 2 Pass (12-05)",
+   "date": "2026-12-05",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/decibel-metal-beer-festival-day-2-denver-colorado-12-05-2026/event/1E006490A17D9473",
+   "type": "concert"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-05",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-28/",
+   "type": "concert"
+  },
+  {
+   "venue": "Marquis Theater",
+   "title": "Colorado Hardcore Toy Drive Feat. All Out War",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/colorado-hardcore-toy-drive-feat-all-denver-colorado-12-05-2026/event/1E006541AC5A9459",
+   "type": "concert",
+   "tickets": {
+    "box": 349,
+    "resale": 0,
+    "checked": "2026-12-02T01:07:42.511Z",
+    "from": 30
+   }
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "Magoo",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://www.axs.com/events/1490276/magoo-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Boettcher Concert Hall",
+   "title": "A Classical Christmas",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://tickets.coloradosymphony.org/7926",
+   "type": "arts"
+  },
+  {
+   "venue": "Boettcher Concert Hall",
+   "title": "Colorado Symphony Orchestra presents A Classical Christmas",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "http://www.artscomplex.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Mission Ballroom",
+   "title": "Boogie T's 360° Spectacula",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1423002/boogie-ts-360-spectacula-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Cleaner + Arson Charge + Low Blow",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://hi-dive.com/listing/cleaner-arson-charge-low-blow/",
+   "type": "concert"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "Carnivale De Sensuale: Krampus",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://holdmyticket.com/tickets/468324",
+   "type": "concert"
+  },
+  {
+   "venue": "Gothic Theatre",
+   "title": "Pokey LaFarge",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1435098/pokey-lafarge-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Boulder Theater",
+   "title": "Victor Wooten & The Wooten Brothers with MMB3 Organ Trio",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.z2ent.com/events/detail/wooten-brothers-2026-bt",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Bertha: Grateful Drag | The World’s First All-Drag Grateful Dead Tribute Band **Saturday 12/5**",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "url": "https://cervantesmasterpiece.com/event/bertha-grateful-drag-the-worlds-first-all-drag-grateful-dead-tribute-band-saturday-12-5/cervantes-masterpiece-ballroom/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Lil Fish w/ DELTAnine, Bass Temple, Bloomurian",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "url": "https://cervantesmasterpiece.com/event/lil-fish-w-deltanine-bass-temple-bloomurian/cervantes-other-side/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Summit Music Hall",
+   "title": "BRESH - 18+",
+   "date": "2026-12-05",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/bresh-18-denver-colorado-12-05-2026/event/1E006531ECA4DF79",
+   "type": "concert",
+   "tickets": {
+    "box": 979,
+    "resale": 0,
+    "checked": "2026-12-02T01:07:44.151Z",
+    "from": 12.25
+   }
+  },
+  {
+   "venue": "Club Vinyl",
+   "title": "Nilsix",
+   "date": "2026-12-05",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/nilsix-club-vinyl-tickets/15053753",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T01:44:57.198Z",
+    "from": 24.95
+   }
+  },
+  {
+   "venue": "Club Vinyl",
+   "title": "POLYAMOR: Davyboi & Mika Heggemann",
+   "date": "2026-12-05",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/polyamor-davyboi-mika-heggemann-the-basement-at-club-vinyl-tickets/14397714",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T01:44:59.854Z",
+    "from": 24.95
+   }
   }
  ]
 }
