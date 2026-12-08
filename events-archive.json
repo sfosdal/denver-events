@@ -3303,6 +3303,14 @@
    "type": "concert"
   },
   {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Lil Peep: Live Forever",
+   "date": "2026-11-14",
+   "time": "17:00",
+   "url": "https://www.redrocksonline.com/events/lil-peep-live-forever-1723913/",
+   "type": "concert"
+  },
+  {
    "venue": "Paramount Theatre",
    "title": "Fortune Feimster: Takin' Care of Biscuits Live Special Taping",
    "date": "2026-11-14",
@@ -6092,6 +6100,240 @@
     "checked": "2026-12-05T01:44:59.854Z",
     "from": 24.95
    }
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Geoffrey Asmus",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/geoffrey-asmus",
+   "type": "arts"
+  },
+  {
+   "venue": "The Fillmore Auditorium",
+   "title": "Fetty Wap: Nostalgia Tour",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.ticketmaster.com/fetty-wap-nostalgia-tour-denver-colorado-12-06-2026/event/1E0064ABBAF99C48",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:23:43.945Z",
+    "from": 124.02
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "National Western Complex",
+   "title": "Breakfast With Santa",
+   "date": "2026-12-06",
+   "time": "10:00",
+   "url": "https://national-western-center-authority.square.site/s/shop",
+   "type": "community"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "School Of Rock: Golden/Lakewood",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "url": "https://holdmyticket.com/tickets/469575",
+   "type": "concert"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Boettcher Concert Hall",
+   "title": "Colorado Symphony Orchestra presents A Classical Christmas",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "http://www.artscomplex.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Empower Field at Mile High",
+   "title": "Denver Broncos vs. Miami Dolphins",
+   "date": "2026-12-06",
+   "time": "14:05:00",
+   "url": "https://www.ticketmaster.com/denver-broncos-vs-miami-dolphins-denver-colorado-12-06-2026/event/1E00647804323796",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-19T22:59:42.692Z",
+    "from": 196.35
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Ophelia's Electric Soapbox",
+   "title": "Crimson Burlesque",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/crimson-burlesque-denver-colorado-12-06-2026/event/1E00653D6BEE285F",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:24:24.201Z",
+    "from": 53.65
+   }
+  },
+  {
+   "venue": "Chautauqua Auditorium",
+   "title": "Talking to the Sun: A Film Screening and School Garden Fundraiser",
+   "date": "2026-12-06",
+   "time": "16:30",
+   "url": "https://www.eventbrite.com/e/talking-to-the-sun-a-film-screening-and-school-garden-fundraiser-tickets-2003778836440",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-06",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-27/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Spun Out Scratch Showcase Ft. The Gaslamp Killer w/ Mikey Thunder, Brisco Jones, Duper, Rasta4i, cap’n nocap’n & the Floss Boss",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "url": "https://cervantesmasterpiece.com/event/spun-out-scratch-showcase-ft-the-gaslamp-killer-w-mikey-thunder-brisco-jones-duper-rasta4i-capn-nocapn-the-floss-boss/cervantes-other-side/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Jersey Boys (Touring)",
+   "date": "2026-12-06",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-06",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ophelia's Electric Soapbox",
+   "title": "Crimson Burlesque",
+   "date": "2026-12-06",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/crimson-burlesque-denver-colorado-12-06-2026/event/1E00653D6D0B2987",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:24:44.245Z",
+    "from": 53.65
+   }
+  },
+  {
+   "venue": "Bluebird Theater",
+   "title": "Victor Wooten and The Wooten Brothers",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://www.axs.com/events/1493845/victor-wooten-and-the-wooten-brothers-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Ball Arena",
+   "title": "Denver Nuggets v Sacramento Kings",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/denver-nuggets-v-sacramento-kings-denver-colorado-12-06-2026/event/1E00650BB750B811",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T23:18:31.667Z",
+    "from": 20.4
+   }
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Home Free: Coming Home For The Holidays",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/home-free-coming-home-for-the-denver-colorado-12-06-2026/event/1E006523CB06E28F",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:25:04.353Z",
+    "from": 41.8
+   }
+  },
+  {
+   "venue": "Gothic Theatre",
+   "title": "Matt Hansen - The Orchid Tour",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1451800/matt-hansen-the-orchid-tour-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "The Fillmore Auditorium",
+   "title": "Trippie Redd - The Non-disclosure Agreement Tour",
+   "date": "2026-12-07",
+   "time": "",
+   "url": "https://www.ticketmaster.com/trippie-redd-the-nondisclosure-agreement-tour-denver-colorado-12-07-2026/event/1E006532A888D0BB",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T23:36:38.327Z",
+    "from": 238
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-07",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-1/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mission Ballroom",
+   "title": "Parker McCollum & Gavin Adcock",
+   "date": "2026-12-07",
+   "time": "19:30",
+   "url": "https://www.axs.com/events/1629387/parker-mccollum-gavin-adcock-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Criminal Presents: An Evening with Phoebe Judge",
+   "date": "2026-12-07",
+   "time": "19:30",
+   "url": "https://cervantesmasterpiece.com/event/criminal-presents-an-evening-with-phoebe-judge/cervantes-masterpiece-ballroom/denver-colorado/",
+   "type": "concert"
   }
  ]
 }
