@@ -6334,6 +6334,68 @@
    "time": "19:30",
    "url": "https://cervantesmasterpiece.com/event/criminal-presents-an-evening-with-phoebe-judge/cervantes-masterpiece-ballroom/denver-colorado/",
    "type": "concert"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "New Talent Night",
+   "date": "2026-12-08",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/new-talent-night",
+   "type": "arts"
+  },
+  {
+   "venue": "Marquis Theater",
+   "title": "The Kilans - Could You Keep It Dark? Tour",
+   "date": "2026-12-08",
+   "time": "",
+   "url": "https://www.ticketmaster.com/the-kilans-could-you-keep-it-denver-colorado-12-08-2026/event/1E006505BAB8DCD6",
+   "type": "concert",
+   "tickets": {
+    "box": 200,
+    "resale": 0,
+    "checked": "2026-12-07T23:38:56.960Z",
+    "from": 10
+   }
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-08",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-25/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Swing Nights Lindy Jam **TUESDAY 12/8**",
+   "date": "2026-12-08",
+   "time": "18:00",
+   "url": "https://cervantesmasterpiece.com/event/swing-nights-lindy-jam-tuesday-12-8/cervantes-masterpiece-ballroom/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Fillmore Auditorium",
+   "title": "DragonForce: Inhuman Rampage 20th Anniversary",
+   "date": "2026-12-08",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/dragonforce-inhuman-rampage-20th-anniversary-denver-colorado-12-08-2026/event/1E0064B4B096B384",
+   "type": "concert"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Robber Robber with Bloodsports",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://hi-dive.com/listing/robber-robber/",
+   "type": "concert"
+  },
+  {
+   "venue": "Boulder Theater",
+   "title": "Jim James (Solo Acoustic) with special guest Lauren Frihauf",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://www.z2ent.com/events/detail/jim-james-2026-bt",
+   "type": "concert"
   }
  ]
 }
