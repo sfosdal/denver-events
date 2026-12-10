@@ -6396,6 +6396,71 @@
    "time": "20:00",
    "url": "https://www.z2ent.com/events/detail/jim-james-2026-bt",
    "type": "concert"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Adam Cayton-Holland",
+   "date": "2026-12-09",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/adam-cayton-holland",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-24/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Creekbed Carter Hogan + Jude Brothers + Gion Davis & The Designated Strangers",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://hi-dive.com/listing/creekbed-carter-hogan-jude-brothers/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ball Arena",
+   "title": "Jonas Brothers: The Burning Up Tour All Over Again",
+   "date": "2026-12-09",
+   "time": "19:30",
+   "url": "https://www.ticketmaster.com/jonas-brothers-the-burning-up-tour-denver-colorado-12-09-2026/event/1E00650D99D85C06?camefrom=CFC_KSE_RneQapXQUUWeAN6fMjvaWg&utm_source=RneQapXQUUWeAN6fMjvaWg&utm_medium=RneQapXQUUWeAN6fMjvaWg&utm_campaign=RneQapXQUUWeAN6fMjvaWg",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:42:40.694Z",
+    "from": 95.2
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-09",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "Night Lovell",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1622808/night-lovell-tickets",
+   "status": "cancelled",
+   "type": "concert",
+   "statusSince": "2026-10-29T01:13:07.166Z"
+  },
+  {
+   "venue": "Boulder Theater",
+   "title": "Father John Misty (solo) with special guest Damien Jurado",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://www.z2ent.com/events/detail/father-john-misty-2026-bt",
+   "type": "concert"
   }
  ]
 }
