@@ -6461,6 +6461,98 @@
    "time": "20:00",
    "url": "https://www.z2ent.com/events/detail/father-john-misty-2026-bt",
    "type": "concert"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Amber Autry",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/amber-autry",
+   "type": "arts"
+  },
+  {
+   "venue": "Marquis Theater",
+   "title": "Baby Jane's Winter Forever Tour",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://www.ticketmaster.com/baby-janes-winter-forever-tour-denver-colorado-12-10-2026/event/1E006528A7F5556C",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:49:52.005Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Denver Coliseum",
+   "title": "CHSAA State Spirit Championships Day 1",
+   "date": "2026-12-10",
+   "time": "09:00:00",
+   "url": "https://www.denvercoliseum.com/events"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-10",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-23/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Bitstream Bleed + Queen Frog + Circling Girl",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://hi-dive.com/listing/bitstream-bleed-queen-frog-circling-girl/",
+   "type": "concert"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "Outside The Lines Film Showing",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://holdmyticket.com/tickets/468935",
+   "type": "concert"
+  },
+  {
+   "venue": "Chautauqua Auditorium",
+   "title": "Lapompe: A Very Django Holiday Show",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://purchase.chautauqua.com/EventAvailability?WebEventId=EWF121026",
+   "type": "concert",
+   "soldOut": true
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "A Clay Walker Family Christmas",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/a-clay-walker-family-christmas-denver-colorado-12-10-2026/event/1E0064E860C71854",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T02:50:12.223Z",
+    "from": 46.45
+   }
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "BTTRFLY ft. Eric “Benny” Bloom, Dominic Lalli, Adam Deitch, Borahm Lee, Hunter Roberts w/ Off The Cuff",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://cervantesmasterpiece.com/event/bttrfly-ft-eric-benny-bloom-dominic-lalli-adam-deitch-borahm-lee-hunter-roberts-w-off-the-cuff/cervantes-masterpiece-ballroom/denver-colorado/",
+   "type": "concert"
   }
  ]
 }
