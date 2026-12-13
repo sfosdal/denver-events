@@ -6775,6 +6775,279 @@
     "checked": "2026-12-08T20:46:43.400Z"
    },
    "soldOut": true
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Amber Autry",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/amber-autry",
+   "type": "arts"
+  },
+  {
+   "venue": "The Fillmore Auditorium",
+   "title": "Beartooth: Pure Ecstasy World Tour",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-denver-colorado-12-12-2026/event/1E0064ACE8D5E3F3",
+   "type": "concert"
+  },
+  {
+   "venue": "Denver Coliseum",
+   "title": "CHSAA State Spirit Championships Day 3",
+   "date": "2026-12-12",
+   "time": "08:00:00",
+   "url": "https://www.denvercoliseum.com/events"
+  },
+  {
+   "venue": "Chautauqua Auditorium",
+   "title": "Winterfest | Boulder Colorado",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://www.chautauqua.com/event/winterfest-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "National Western Complex",
+   "title": "Denver Card Show",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://denvercardshows.com/",
+   "type": "community"
+  },
+  {
+   "venue": "Bluebird Theater",
+   "title": "The Rock and Roll Playhouse plays Music of Taylor Swift for Kids",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "url": "https://www.axs.com/events/1644065/the-rock-and-roll-playhouse-plays-music-of-taylor-swift-for-kids-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "National Western Complex",
+   "title": "Western Wonderland",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "url": "https://nationalwesterncenter.com/western-wonderland/",
+   "type": "community"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-12",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Boettcher Concert Hall",
+   "title": "Colorado Symphony Orchestra presents A Colorado Christmas",
+   "date": "2026-12-12",
+   "time": "14:30:00",
+   "url": "http://www.artscomplex.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "The Decemburger V",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "url": "https://hi-dive.com/listing/the-decemburger-v/",
+   "type": "concert"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-21/",
+   "type": "concert"
+  },
+  {
+   "venue": "Boettcher Concert Hall",
+   "title": "Colorado Symphony Orchestra presents A Colorado Christmas",
+   "date": "2026-12-12",
+   "time": "18:00:00",
+   "url": "http://www.artscomplex.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Summit Music Hall",
+   "title": "Drop Dead Gorgeous",
+   "date": "2026-12-12",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/drop-dead-gorgeous-denver-colorado-12-12-2026/event/1E0064A5C76EEDAE",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:43:59.514Z",
+    "from": 44.25
+   }
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-12",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "Depeche Mode, Psychedelic Furs & New Order Tributes!",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://holdmyticket.com/tickets/466297",
+   "type": "concert"
+  },
+  {
+   "venue": "Ball Arena",
+   "title": "Colorado Avalanche v Washington Capitals",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/colorado-avalanche-v-washington-capitals-denver-colorado-12-12-2026/event/1E0064EEB2DC9F45",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "TVAS",
+     "ALT2",
+     "KTVD"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:44:19.641Z",
+    "from": 119.75
+   }
+  },
+  {
+   "venue": "Marquis Theater",
+   "title": "Naethan Apollo: Make Things Better Charity Concert",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/naethan-apollo-make-things-better-charity-denver-colorado-12-12-2026/event/1E006528CFE68DA5",
+   "type": "concert",
+   "tickets": {
+    "box": 1,
+    "resale": 36,
+    "checked": "2026-12-10T01:44:22.540Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Maria Bamford",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/maria-bamford-denver-colorado-12-12-2026/event/1E00643EAA6081B1",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:44:42.772Z",
+    "from": 39.4
+   }
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "ZULAN",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1629383/zulan-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "lespecial presents – lespectacle w/ Photon, Dark City Thunder (Dark City Agent x Mikey Thunder) **SATURDAY 12/12**",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://cervantesmasterpiece.com/event/lespecial-presents-lespectacle-w-photon-dark-city-thunder-dark-city-agent-x-mikey-thunder-saturday-12-12/cervantes-masterpiece-ballroom/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Gothic Theatre",
+   "title": "The Railbenders",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1541561/the-railbenders-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Boulder Theater",
+   "title": "Ripe with Sunkissd",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://www.z2ent.com/events/detail/ripe-2026-bt",
+   "type": "concert"
+  },
+  {
+   "venue": "Mission Ballroom",
+   "title": "LYNY",
+   "date": "2026-12-12",
+   "time": "20:30",
+   "url": "https://www.axs.com/events/1368254/lyny-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Chez w/ Gunk, Aznadel, Bandito Jones Tribute Set, Headnod",
+   "date": "2026-12-12",
+   "time": "20:30",
+   "url": "https://cervantesmasterpiece.com/event/chez-w-gunk-aznadel-bandito-jones-tribute-set-headnod/cervantes-other-side/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bluebird Theater",
+   "title": "Taylor Fest",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://www.axs.com/events/1704426/taylor-fest-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Ophelia's Electric Soapbox",
+   "title": "Reprise: Recreating Iconic Phish Shows",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/reprise-recreating-iconic-phish-shows-denver-colorado-12-12-2026/event/1E006519A4AC90FA",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:45:03.007Z",
+    "from": 28.9
+   }
+  },
+  {
+   "venue": "Club Vinyl",
+   "title": " Tsu Nami",
+   "date": "2026-12-12",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/-tsu-nami-the-basement-at-club-vinyl-tickets/14319604",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:14:36.589Z",
+    "from": 24.95
+   }
+  },
+  {
+   "venue": "Club Vinyl",
+   "title": "Alex Wann",
+   "date": "2026-12-12",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/alex-wann-club-vinyl-tickets/14373054",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:14:38.474Z",
+    "from": 24.95
+   }
   }
  ]
 }
