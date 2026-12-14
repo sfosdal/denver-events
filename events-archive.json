@@ -7048,6 +7048,124 @@
     "checked": "2026-12-12T17:14:38.474Z",
     "from": 24.95
    }
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Louis Johnson",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/louis-johnson",
+   "type": "arts"
+  },
+  {
+   "venue": "National Western Complex",
+   "title": "Denver Card Show",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "url": "https://denvercardshows.com/",
+   "type": "community"
+  },
+  {
+   "venue": "National Western Complex",
+   "title": "Western Wonderland",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "url": "https://nationalwesterncenter.com/western-wonderland/",
+   "type": "community"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Boettcher Concert Hall",
+   "title": "Colorado Symphony Orchestra presents A Colorado Christmas",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "http://www.artscomplex.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Looney Ando Celebration Of Life",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "url": "https://cervantesmasterpiece.com/event/looney-ando-celebration-of-life/cervantes-other-side/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Art Mart (5-9pm)",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "url": "https://hi-dive.com/listing/art-mart-5-9pm-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "The Naughty North Pole Show - An Erotic Holiday Spectacular!",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "url": "https://holdmyticket.com/tickets/467289",
+   "type": "concert"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-13",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-20/",
+   "type": "concert"
+  },
+  {
+   "venue": "Summit Music Hall",
+   "title": "Miss May I x Born Of Osiris",
+   "date": "2026-12-13",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/miss-may-i-x-born-of-denver-colorado-12-13-2026/event/1E00650AA4A18FB4",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:05:37.314Z",
+    "from": 39.5
+   }
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "Dead Poet Society x Honey Revenge",
+   "date": "2026-12-13",
+   "time": "18:30",
+   "url": "https://www.axs.com/events/1540165/dead-poet-society-x-honey-revenge-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet: The Nutcracker",
+   "date": "2026-12-13",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mission Ballroom",
+   "title": "Trivium",
+   "date": "2026-12-13",
+   "time": "18:35",
+   "url": "https://www.axs.com/events/1524012/trivium-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Boulder Theater",
+   "title": "Trace Bundy 18th Annual Acoustic Holiday With very special guest Andy McKee",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://www.z2ent.com/events/detail/trace-bundy-2026-bt",
+   "type": "concert"
   }
  ]
 }
