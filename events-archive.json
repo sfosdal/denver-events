@@ -7166,6 +7166,41 @@
    "time": "19:00",
    "url": "https://www.z2ent.com/events/detail/trace-bundy-2026-bt",
    "type": "concert"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Thick Skin",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/thick-skin",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-14",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-19/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ball Arena",
+   "title": "Colorado Avalanche v Utah Mammoth",
+   "date": "2026-12-14",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/colorado-avalanche-v-utah-mammoth-denver-colorado-12-14-2026/event/1E0064EEB2E09F57",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ALT"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:31:04.171Z",
+    "from": 86.7
+   }
   }
  ]
 }
