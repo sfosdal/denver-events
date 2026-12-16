@@ -7201,6 +7201,38 @@
     "checked": "2026-12-10T02:31:04.171Z",
     "from": 86.7
    }
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "New Talent Night",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/new-talent-night",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-15",
+   "time": "17:30",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-18/",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Swing Nights Lindy Jam **TUESDAY 12/15**",
+   "date": "2026-12-15",
+   "time": "18:00",
+   "url": "https://cervantesmasterpiece.com/event/swing-nights-lindy-jam-tuesday-12-15/cervantes-masterpiece-ballroom/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Love Actually in Concert",
+   "date": "2026-12-15",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "concert"
   }
  ]
 }
