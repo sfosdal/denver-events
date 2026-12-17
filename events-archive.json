@@ -7233,6 +7233,83 @@
    "time": "19:30:00",
    "url": "https://www.denvercenter.org/",
    "type": "concert"
+  },
+  {
+   "venue": "National Western Complex",
+   "title": "Private Party",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://nationalwesterncenter.com/event/private-party/",
+   "type": "community"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Chris Higgins",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/chris-higgins",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-16",
+   "time": "17:00",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-17/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ball Arena",
+   "title": "Colorado Avalanche v New York Islanders",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/colorado-avalanche-v-new-york-islanders-denver-colorado-12-16-2026/event/1E0064EEB2E39F5E",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "KUSA",
+     "ALT",
+     "KTVD"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:14:59.608Z",
+    "from": 53.7
+   }
+  },
+  {
+   "venue": "Boulder Theater",
+   "title": "Face Vocal Band Presents: Christmas! Christmas!! Christmas!!!",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://www.z2ent.com/events/detail/face-vocal-band-2026-bt",
+   "type": "concert"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Boettcher Concert Hall",
+   "title": "Colorado Symphony Orchestra presents John Denver - A Rocky Mountain Christmas",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "http://www.artscomplex.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Bellco Theatre",
+   "title": "Cirque Musica Holiday Wonderland",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "http://bellcotheatre.com/",
+   "type": "arts"
   }
  ]
 }
