@@ -7403,6 +7403,193 @@
    "time": "20:30",
    "url": "https://cervantesmasterpiece.com/event/shift-ft-lucid-vision-midicinal-w-nyquist-sndy-know-self-tweener-sets/cervantes-other-side/denver-colorado/",
    "type": "concert"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Mannheim Steamroller Christma by Chip Davis",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://www.denvercenter.org/tickets-events/mannheim-steamroller-christmas-by-chip-davis/",
+   "type": "arts"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Jeff Arcuri",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/jeff-arcuri",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-15/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "The Potato Pirates + Cheap Perfume + Team Nonexistent (Sold Out)",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://hi-dive.com/listing/the-potato-pirates-cheap-perfume-team-nonexistent-benefit-for-safehouse-denver/",
+   "type": "concert"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "Neuromorphic + Let Them Burn",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://holdmyticket.com/tickets/468734",
+   "type": "concert"
+  },
+  {
+   "venue": "Ball Arena",
+   "title": "Colorado Avalanche v Carolina Hurricanes",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/colorado-avalanche-v-carolina-hurricanes-denver-colorado-12-18-2026/event/1E0064EEB2E89F6A",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ALT"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:31:21.915Z",
+    "from": 124.9
+   }
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Mannheim Steamroller Christmas",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Marquis Theater",
+   "title": "Evil Island",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/evil-island-denver-colorado-12-18-2026/event/1E006511C123AE8E",
+   "type": "concert",
+   "tickets": {
+    "box": 238,
+    "resale": 0,
+    "checked": "2026-12-15T07:31:24.112Z",
+    "from": 14.75
+   }
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "Canabliss",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1518860/canabliss-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Bluebird Theater",
+   "title": "ATOMGA",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1579455/atomga-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Billy Failing’s Holiday Sleigh Ride w/ Bronwyn + Johnny Mullenax w/ Broken Compass Bluegrass, Jason Carter Band **FRIDAY 12/18**",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://cervantesmasterpiece.com/event/billy-failings-holiday-sleigh-ride-w-bronwyn-johnny-mullenax-w-broken-compass-bluegrass-jason-carter-band-friday-12-18/cervantes-and-other-side-dual-venue/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Fillmore Auditorium",
+   "title": "Electronic Orchestra",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/electronic-orchestra-denver-colorado-12-18-2026/event/1E006457B75FAB0C",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-15T21:05:08.799Z"
+  },
+  {
+   "venue": "Grizzly Rose",
+   "title": "Easton Corbin",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/easton-corbin-grizzly-rose-tickets/14992433",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:35:58.909Z",
+    "from": 43.69
+   }
+  },
+  {
+   "venue": "Gothic Theatre",
+   "title": "Dumb Nathan Fielder Rave",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://www.axs.com/events/1694854/dumb-nathan-fielder-rave-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Summit Music Hall",
+   "title": "Blade Rave - 21+",
+   "date": "2026-12-18",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/blade-rave-21-denver-colorado-12-18-2026/event/1E006547DF52FA56",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:32:04.529Z",
+    "from": 28
+   }
+  },
+  {
+   "venue": "Club Vinyl",
+   "title": "Hex Cougar x Acyan",
+   "date": "2026-12-18",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/hex-cougar-x-acyan-the-basement-at-club-vinyl-tickets/14366684",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:36:00.743Z",
+    "from": 14.95
+   }
+  },
+  {
+   "venue": "Club Vinyl",
+   "title": "Mesto",
+   "date": "2026-12-18",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/mesto-club-vinyl-tickets/14373074",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:36:02.535Z",
+    "from": 24.95
+   }
   }
  ]
 }
