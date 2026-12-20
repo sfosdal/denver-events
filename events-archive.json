@@ -7590,6 +7590,284 @@
     "checked": "2026-12-15T23:36:02.535Z",
     "from": 24.95
    }
+  },
+  {
+   "venue": "National Western Complex",
+   "title": "CU Anschutz Commencement Ceremony",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://www.cuanschutz.edu/commencement",
+   "type": "community"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Jeff Arcuri",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/jeff-arcuri",
+   "type": "arts"
+  },
+  {
+   "venue": "National Western Complex",
+   "title": "Breakfast With Santa",
+   "date": "2026-12-19",
+   "time": "10:00",
+   "url": "https://national-western-center-authority.square.site/s/shop",
+   "type": "community"
+  },
+  {
+   "venue": "National Western Complex",
+   "title": "Western Wonderland",
+   "date": "2026-12-19",
+   "time": "11:00",
+   "url": "https://nationalwesterncenter.com/western-wonderland/",
+   "type": "community"
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Mannheim Steamroller Christmas",
+   "date": "2026-12-19",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-19",
+   "time": "13:00:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-19",
+   "time": "17:00",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-14/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Fillmore Auditorium",
+   "title": "Tech N9ne",
+   "date": "2026-12-19",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/tech-n9ne-denver-colorado-12-19-2026/event/1E00652BB3A497CE",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-03T01:01:08.510Z",
+    "from": 105.9
+   }
+  },
+  {
+   "venue": "The Buell Theatre",
+   "title": "Mannheim Steamroller Christmas",
+   "date": "2026-12-19",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-19",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mission Ballroom",
+   "title": "AHEE",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://www.axs.com/events/1447619/ahee-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Ball Arena",
+   "title": "Denver Nuggets v Los Angeles Lakers",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/denver-nuggets-v-los-angeles-lakers-denver-colorado-12-19-2026/event/1E00650BB758B823",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBA TV"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-18T22:29:24.763Z",
+    "from": 59.9
+   }
+  },
+  {
+   "venue": "Summit Music Hall",
+   "title": "Breathe Carolina",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/breathe-carolina-denver-colorado-12-19-2026/event/1E006522C53DC4E9",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-18T22:29:44.775Z",
+    "from": 39.99
+   }
+  },
+  {
+   "venue": "Marquis Theater",
+   "title": "Drag the River",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/drag-the-river-denver-colorado-12-19-2026/event/1E0064BE1B8317F3",
+   "type": "concert",
+   "tickets": {
+    "box": 201,
+    "resale": 0,
+    "checked": "2026-12-18T22:29:46.663Z",
+    "from": 10
+   }
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "Buffalo Traffic Jam",
+   "date": "2026-12-19",
+   "time": "19:25",
+   "url": "https://www.axs.com/events/1438437/buffalo-traffic-jam-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Bluebird Theater",
+   "title": "Emma Ruth Rundle - These Killing Times",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "url": "https://www.axs.com/events/1533686/emma-ruth-rundle-these-killing-times-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "Denver Rock Orchestra: Holiday Rock!",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "url": "https://holdmyticket.com/tickets/467942",
+   "type": "concert"
+  },
+  {
+   "venue": "Boettcher Concert Hall",
+   "title": "Too Hot to Handel: A Gospel Messiah",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "url": "https://tickets.coloradosymphony.org/7930",
+   "type": "arts"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Face Vocal Band presents Christmas! Christmas!! Christmas!!!",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/face-vocal-band-presents-christmas-christmas-denver-colorado-12-19-2026/event/1E006503AD4BA898",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-18T22:30:06.807Z",
+    "from": 29.95
+   }
+  },
+  {
+   "venue": "Boettcher Concert Hall",
+   "title": "Colorado Symphony Orchestra presents Too Hot to Handel",
+   "date": "2026-12-19",
+   "time": "19:30:00",
+   "url": "http://www.artscomplex.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "title": "Billy Failing’s Holiday Sleigh Ride w/ Broken Compass Bluegrass + Johnny Mullenax w/ Bonfire Dub **SATURDAY 12/19**",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://cervantesmasterpiece.com/event/billy-failings-holiday-sleigh-ride-w-broken-compass-bluegrass-johnny-mullenax-w-bonfire-dub-saturday-12-19/cervantes-and-other-side-dual-venue/denver-colorado/",
+   "type": "concert"
+  },
+  {
+   "venue": "Boulder Theater",
+   "title": "Dead Floyd",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://www.z2ent.com/events/detail/dead-floyd-2026-bt",
+   "type": "concert"
+  },
+  {
+   "venue": "Hi-Dive",
+   "title": "Native Daughters + El Welk + Cryptic Witch",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://hi-dive.com/listing/native-daughters-el-welk-cryptic-witch/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mission Ballroom",
+   "title": "Ahee (16 and Over)",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.missionballroom.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bluebird Theater",
+   "title": "Emma Ruth Rundle w/ Cinder Well",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.bluebirdtheater.net",
+   "type": "concert"
+  },
+  {
+   "venue": "Ophelia's Electric Soapbox",
+   "title": "iZCALLi w/ El Jaguar de La Muerte",
+   "date": "2026-12-19",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/izcalli-w-el-jaguar-de-la-denver-colorado-12-19-2026/event/1E006548C4DAAD0A",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-18T22:30:26.988Z",
+    "from": 28.9
+   }
+  },
+  {
+   "venue": "Club Vinyl",
+   "title": "UNIIQU3",
+   "date": "2026-12-19",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/uniiqu3-club-vinyl-tickets/15068903",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:11:50.285Z",
+    "from": 24.95
+   }
+  },
+  {
+   "venue": "Club Vinyl",
+   "title": "Mishell",
+   "date": "2026-12-19",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/mishell-the-basement-at-club-vinyl-tickets/14373104",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:11:07.140Z",
+    "from": 19.95
+   }
   }
  ]
 }
