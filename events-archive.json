@@ -7868,6 +7868,81 @@
     "checked": "2026-12-19T20:11:07.140Z",
     "from": 19.95
    }
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Kevin Fitzgerald Presents",
+   "date": "2026-12-20",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/kevin-fitzgerald-presents",
+   "type": "arts"
+  },
+  {
+   "venue": "National Western Complex",
+   "title": "Western Wonderland",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "url": "https://nationalwesterncenter.com/western-wonderland/",
+   "type": "community"
+  },
+  {
+   "venue": "Oriental Theater",
+   "title": "School Of Rock: Highlands Ranch",
+   "date": "2026-12-20",
+   "time": "12:00",
+   "url": "https://holdmyticket.com/tickets/469709",
+   "type": "concert"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-13/",
+   "type": "concert"
+  },
+  {
+   "venue": "Ball Arena",
+   "title": "Colorado Avalanche v Seattle Kraken",
+   "date": "2026-12-20",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/colorado-avalanche-v-seattle-kraken-denver-colorado-12-20-2026/event/1E0064EEB2EC9F71",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ALT"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T21:18:20.347Z",
+    "from": 60.9
+   }
+  },
+  {
+   "venue": "Ellie Caulkins Opera House",
+   "title": "Colorado Ballet presents The Nutcracker",
+   "date": "2026-12-20",
+   "time": "18:30:00",
+   "url": "https://www.denvercenter.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Ogden Theatre",
+   "title": "Buffalo Traffic Jam",
+   "date": "2026-12-20",
+   "time": "19:25",
+   "url": "https://www.axs.com/events/1443715/buffalo-traffic-jam-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Bluebird Theater",
+   "title": "JD McPherson - Socks: A Rock N Roll Christmas Tour",
+   "date": "2026-12-20",
+   "time": "20:00",
+   "url": "https://www.axs.com/events/1597288/jd-mcpherson-socks-a-rock-n-roll-christmas-tour-tickets",
+   "type": "concert"
   }
  ]
 }
