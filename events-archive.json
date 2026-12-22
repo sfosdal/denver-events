@@ -7943,6 +7943,22 @@
    "time": "20:00",
    "url": "https://www.axs.com/events/1597288/jd-mcpherson-socks-a-rock-n-roll-christmas-tour-tickets",
    "type": "concert"
+  },
+  {
+   "venue": "Comedy Works",
+   "title": "Thick Skin",
+   "date": "2026-12-21",
+   "time": "",
+   "url": "https://www.comedyworks.com/comedians/thick-skin",
+   "type": "arts"
+  },
+  {
+   "venue": "Red Rocks Amphitheatre",
+   "title": "Christmas in Color",
+   "date": "2026-12-21",
+   "time": "17:00",
+   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-12/",
+   "type": "concert"
   }
  ]
 }
